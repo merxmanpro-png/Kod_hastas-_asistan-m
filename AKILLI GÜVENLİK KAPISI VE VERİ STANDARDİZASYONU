@@ -21,4 +21,3 @@ else:
             print("hata")
     else:
         print("hata")
-        #ben isim küçük olarak çıkıcak
