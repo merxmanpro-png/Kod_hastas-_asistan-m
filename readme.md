@@ -1,9 +1,12 @@
 Kod Yazarı:mert
-#AKILLI GÜVENLİK KAPISI VE VERİ STANDARDİZASYONU
-##Amacı:role göre kapının açılması veya açılmaması
-#senaryo:yönetici ve personel rolleri olucaktır büyük harfle yazsa bile giriş yapıcaktır yönetici rolünde direk kapı açılır ama personelde dereceden geçilir 6 derece vardır 2'ye eşit ve altı dereceliler giriş yapamayacaktır 3'e eşit ve üstü dereceliler kapıdan geçebilcek cevap verirken ismi ile hitap edicek.
-#ÇÖZÜM:
-'''python
+# AKILLI GÜVENLİK KAPISI VE VERİ STANDARDİZASYONU
+
+## Amacı:role göre kapının açılması veya açılmaması
+
+# senaryo:yönetici ve personel rolleri olucaktır büyük harfle yazsa bile giriş yapıcaktır yönetici rolünde direk kapı açılır ama personelde dereceden geçilir 6 derece vardır 2'ye eşit ve altı dereceliler giriş yapamayacaktır 3'e eşit ve üstü dereceliler kapıdan geçebilcek cevap verirken ismi ile hitap edicek.
+
+# Çözüm:
+```python
 print("-----akıllı güvenlik kapısı kontrol paneli-----")
 isim=str(input("isminizi giriniz:"))
 isim_temiz=isim.lower()
@@ -22,4 +25,4 @@ else:
             print("hata")
     else:
         print("hata")
-'''
+
